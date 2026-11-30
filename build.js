@@ -762,9 +762,6 @@ function build() {
   copyDir(path.join(ROOT, 'src', 'static'), DIST);
   copyDir(path.join(ROOT, 'uploads'), path.join(DIST, 'uploads'));
   copyDir(path.join(ROOT, 'admin'), path.join(DIST, 'admin'));
-  // Vercel cleanUrls 会把 /admin/ 重定向到 /admin；
-  // Decap CMS 会从站点根目录请求 config.yml，因此额外生成一份根目录配置。
-  writeOut('config.yml', fs.readFileSync(path.join(ROOT, 'admin', 'config.yml'), 'utf8'));
 
   const pages = 7 + products.length + news.length;
   console.log(`构建完成：${pages} 个页面，${products.length} 个案例，${news.length} 篇资讯。`);
