@@ -1,0 +1,23 @@
+{
+  "name": "USCIEN 优尚网络",
+  "short_name": "USCIEN",
+  "tagline": "外贸网站建设 · 阿里巴巴国际站装修 · 海外产品推广",
+  "description": "USCIEN 优尚网络专注为外贸企业提供网站建设、阿里巴巴国际站装修、Google SEO 与海外产品推广服务，15 个工作日上线，源码完整交付。",
+  "keywords": "外贸网站建设,外贸网站制作,阿里巴巴国际站装修,Google SEO,海外推广,英文网站制作,外贸独立站",
+  "email": "38308953@qq.com",
+  "phone": "+86 138 0000 0000",
+  "phone_note": "（电话为占位内容，请在后台或 content/site.json 中修改）",
+  "wechat": "uscien-service",
+  "address": "中国 · 深圳（地址可在后台修改）",
+  "work_time": "周一至周六 9:00 - 18:30（海外客户支持邮件沟通）",
+  "domain": "https://www.uscien.com",
+  "icp": "",
+  "hero_title": "把工厂和产品，搬到海外客户眼前",
+  "hero_subtitle": "我们帮外贸企业做官网、装修阿里巴巴国际站、做 Google 推广。需求确认后最快 15 个工作日上线，源码完整交付，不绑定任何平台。",
+  "stats": [
+    { "num": "200+", "label": "服务外贸企业" },
+    { "num": "15天", "label": "平均上线周期" },
+    { "num": "68%", "label": "客户复购与转介绍" },
+    { "num": "12+", "label": "支持站点语言" }
+  ]
+}
