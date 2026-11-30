@@ -49,8 +49,9 @@ git push -u origin main
 
 1. Vercel 项目 → Settings → Domains → 添加 `www.uscien.com` 和 `uscien.com`
 2. 到域名注册商（Google Domains 已迁移至 Squarespace Domains）的 DNS 设置中添加：
-   - `A` 记录：`@` → `76.76.21.21`
-   - `CNAME` 记录：`www` → `cname.vercel-dns.com`
+   - `A` 记录：`@` → `216.198.79.1`
+   - `CNAME` 记录：`www` → `abf168043c84bbaa.vercel-dns-017.com.`
+   （以 Vercel 域名页实际显示的值为准；不要把 `www` 指向 `*.vercel.app`，国内网络可能无法解析）
 3. 等待 DNS 生效（几分钟到几小时），Vercel 会自动签发 HTTPS 证书
 
 ### 4. 开启可视化后台（Decap CMS）
