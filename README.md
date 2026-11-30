@@ -1,4 +1,4 @@
-# USCIEN 优尚网络 · 外贸服务官网
+# USCIEN U科技 · 外贸服务官网
 
 零依赖静态网站：内容存放在 `content/` 目录（JSON），运行 `node build.js` 生成 `dist/` 静态页面。
 配套 Decap CMS 可视化后台（`/admin`），通过 GitHub 账号登录后即可在线添加案例、发布文章、修改联系方式，保存后 Vercel 自动重新构建上线。

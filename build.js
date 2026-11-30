@@ -150,7 +150,7 @@ function header(pagePath) {
   <div class="container header-inner">
     <a class="brand" href="/">
       <img src="/uploads/logo.svg" alt="${esc(site.short_name)} 标志" width="36" height="36">
-      <span class="brand-text"><strong>USCIEN</strong><em>优尚网络 · 外贸建站</em></span>
+      <span class="brand-text"><strong>USCIEN</strong><em>U科技 · 外贸建站</em></span>
     </a>
     <button class="nav-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
     <nav class="main-nav" id="mainNav" aria-label="主导航">
@@ -169,7 +169,7 @@ function footer() {
   return `<footer class="site-footer">
   <div class="container footer-grid">
     <div class="footer-col footer-brand">
-      <a class="brand" href="/"><img src="/uploads/logo.svg" alt="" width="36" height="36"><span class="brand-text"><strong>USCIEN</strong><em>优尚网络</em></span></a>
+      <a class="brand" href="/"><img src="/uploads/logo.svg" alt="" width="36" height="36"><span class="brand-text"><strong>USCIEN</strong><em>U科技</em></span></a>
       <p>${esc(site.tagline)}</p>
       <p class="footer-slogan">懂外贸的网站团队，交付能带来询盘的网站。</p>
     </div>
@@ -473,7 +473,7 @@ ${pageHero('关于我们', '一支懂外贸的网站团队，只做能带来询�
 ${ctaBand()}`;
   return layout({
     title: `关于我们 - ${site.name}`,
-    description: 'USCIEN 优尚网络专注外贸行业网站建设与海外推广，服务 200 多家外贸企业，源码交付、不绑定平台、按节点付款。',
+    description: 'USCIEN U科技专注外贸行业网站建设与海外推广，服务 200 多家外贸企业，源码交付、不绑定平台、按节点付款。',
     pagePath: '/about',
     body
   });
